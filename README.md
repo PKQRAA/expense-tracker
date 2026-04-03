@@ -1,21 +1,30 @@
-# Expense Tracker 🧾
+# Vulnerability Scanner 🔍
 
-A simple command-line tool to track your income and expenses.
+A Python tool to scan files and directories for common security vulnerabilities.
 
 ## Features
-- Add income/expense transactions
-- View transaction history
-- View balance summary
-- Export to CSV
+- Detect hardcoded secrets (API keys, passwords, tokens)
+- Find SQL injection vulnerabilities
+- Detect XSS vulnerabilities in HTML/JS files
+- Scan for insecure file permissions
+- Check for deprecated crypto functions
+- Generate detailed HTML report
+
+## Installation
+```bash
+pip install colorama
+```
 
 ## Usage
 ```bash
-python main.py
+python scanner.py /path/to/scan
+python scanner.py /path/to/scan -o report.html
 ```
 
-## Commands
-- `add` - Add new transaction
-- `list` - View all transactions  
-- `balance` - View current balance
-- `export` - Export to CSV
-- `quit` - Exit
+## Supported Checks
+- Hardcoded credentials detection
+- SQL injection patterns
+- XSS vulnerability patterns
+- Insecure deserialization
+- Hardcoded IP addresses
+- Weak cryptographic algorithms
